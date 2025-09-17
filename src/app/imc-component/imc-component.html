@@ -1,0 +1,21 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Calculadora de IMC</h2>
+
+  <div class="mb-3">
+    <label>Peso (kg):</label>
+    <input type="number" [(ngModel)]="peso" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label>Altura (m):</label>
+    <input type="number" [(ngModel)]="altura" class="form-control" />
+  </div>
+
+  <button class="btn btn-primary" (click)="calcularIMC()">Calcular</button>
+
+
+  <div class="mt-3" *ngIf="imc !== null">
+    <p><strong>IMC:</strong> {{ imc | number:'1.2-2' }}</p>
+    <p><strong>Classificação:</strong> {{ classificacao }}</p>
+  </div>
+</div>

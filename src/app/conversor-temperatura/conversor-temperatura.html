@@ -1,0 +1,15 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Conversor de Temperatura</h2>
+
+  <div class="mb-3">
+    <label>Temperatura (°C):</label>
+    <input type="number" [(ngModel)]="celsius" class="form-control" />
+  </div>
+
+  <button class="btn btn-primary" (click)="converter()">Converter</button>
+
+
+<div class="mt-3" *ngIf="fahrenheit !== null && kelvin !== null">
+  <p><strong>Fahrenheit (°F):</strong> {{ fahrenheit | number:'1.2-2' }}</p>
+  <p><strong>Kelvin (K):</strong> {{ kelvin | number:'1.2-2' }}</p>
+</div>

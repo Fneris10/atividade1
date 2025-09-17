@@ -1,0 +1,29 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Apólice de Seguro</h2>
+
+  <div class="mb-3">
+    <label>Nome do Segurado:</label>
+    <input type="text" [(ngModel)]="nome" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label>Sexo (Masculino/Feminino):</label>
+    <input type="text" [(ngModel)]="sexo" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label>Idade:</label>
+    <input type="number" [(ngModel)]="idade" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label>Valor do Automóvel:</label>
+    <input type="number" [(ngModel)]="valorAutomovel" class="form-control" />
+  </div>
+
+  <button class="btn btn-primary" (click)="calcularApolice()">Calcular Apólice</button>
+
+  <div class="mt-3" *ngIf="valorApolice !== null">
+    <p><strong>Valor da Apólice:</strong> {{ valorApolice | number:'1.2-2' }}</p>
+  </div>
+</div>
